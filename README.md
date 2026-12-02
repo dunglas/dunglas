@@ -20,9 +20,9 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 ## 👷 Currently working on
 
-- [dunglas/mercure](https://github.com/dunglas/mercure): 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications (today)
-- [php/php-src](https://github.com/php/php-src): The PHP Interpreter (today)
-- [dunglas/go-urlpattern](https://github.com/dunglas/go-urlpattern): A spec-compliant implementation of the WHATWG URL Pattern Living Standard written in Go. (1 day ago)
+- [dunglas/mercure](https://github.com/dunglas/mercure): 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications (1 day ago)
+- [php/php-src](https://github.com/php/php-src): The PHP Interpreter (1 day ago)
+- [dunglas/go-urlpattern](https://github.com/dunglas/go-urlpattern): A spec-compliant implementation of the WHATWG URL Pattern Living Standard written in Go. (2 days ago)
 
 ## 🌱 Latest personal projects
 
