@@ -20,9 +20,9 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 ## 👷 Currently working on
 
-- [crazywhalecc/static-php-cli](https://github.com/crazywhalecc/static-php-cli): Build standalone portable PHP binaries on Linux, macOS, Windows, with PHP project together, with popular extensions included. (today)
-- [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (today)
 - [laravel/framework](https://github.com/laravel/framework): Laravel is a web application framework with expressive, elegant syntax. (today)
+- [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (today)
+- [caddyserver/caddy](https://github.com/caddyserver/caddy): Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS (today)
 
 ## 🌱 Latest personal projects
 
