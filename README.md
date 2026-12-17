@@ -22,7 +22,7 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 - [dunglas/symfony-docker](https://github.com/dunglas/symfony-docker): A Docker-based installer and runtime for Symfony. Install: download and `docker compose up`. (today)
 - [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (today)
-- [crazywhalecc/static-php-cli](https://github.com/crazywhalecc/static-php-cli): Build standalone portable PHP binaries on Linux, macOS, Windows, with PHP project together, with popular extensions included. (today)
+- [dunglas/homebrew-frankenphp](https://github.com/dunglas/homebrew-frankenphp): 🍺🧟 Homebrew tap for FrankenPHP (today)
 
 ## 🌱 Latest personal projects
 
