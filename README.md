@@ -20,9 +20,9 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 ## 👷 Currently working on
 
-- [crazywhalecc/static-php-cli](https://github.com/crazywhalecc/static-php-cli): Build standalone portable PHP binaries on Linux, macOS, Windows, with PHP project together, with popular extensions included. (today)
+- [dunglas/symfony-docker](https://github.com/dunglas/symfony-docker): A Docker-based installer and runtime for Symfony. Install: download and `docker compose up`. (today)
 - [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (today)
-- [php/php-src](https://github.com/php/php-src): The PHP Interpreter (today)
+- [crazywhalecc/static-php-cli](https://github.com/crazywhalecc/static-php-cli): Build standalone portable PHP binaries on Linux, macOS, Windows, with PHP project together, with popular extensions included. (today)
 
 ## 🌱 Latest personal projects
 
