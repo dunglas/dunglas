@@ -20,9 +20,9 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 ## 👷 Currently working on
 
-- [rectorphp/rector-src](https://github.com/rectorphp/rector-src): Development repository for Rector.  Check https://github.com/rectorphp/rector for the distribution repository. (1 day ago)
-- [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (1 day ago)
-- [laravel/octane](https://github.com/laravel/octane): Supercharge your Laravel application&#39;s performance. (1 day ago)
+- [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (today)
+- [php/php-src](https://github.com/php/php-src): The PHP Interpreter (1 day ago)
+- [laravel/framework](https://github.com/laravel/framework): Laravel is a web application framework with expressive, elegant syntax. (1 day ago)
 
 ## 🌱 Latest personal projects
 
