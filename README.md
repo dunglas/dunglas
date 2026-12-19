@@ -20,9 +20,9 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 ## 👷 Currently working on
 
-- [rectorphp/rector-src](https://github.com/rectorphp/rector-src): Development repository for Rector.  Check https://github.com/rectorphp/rector for the distribution repository. (today)
-- [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (today)
-- [laravel/octane](https://github.com/laravel/octane): Supercharge your Laravel application&#39;s performance. (today)
+- [rectorphp/rector-src](https://github.com/rectorphp/rector-src): Development repository for Rector.  Check https://github.com/rectorphp/rector for the distribution repository. (1 day ago)
+- [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (1 day ago)
+- [laravel/octane](https://github.com/laravel/octane): Supercharge your Laravel application&#39;s performance. (1 day ago)
 
 ## 🌱 Latest personal projects
 
@@ -36,10 +36,10 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 - [Mercure 0.23.5: Helm chart hardening](https://dunglas.dev/2026/05/mercure-0-23-5-helm-chart-hardening/) (7 months ago)
 - [Coding at the Speed of Thought: The New Era of Symfony Docker](https://dunglas.dev/2026/03/coding-at-the-speed-of-thought-the-new-era-of-symfony-docker/) (8 months ago)
 - [Windows Support for FrankenPHP: It’s Finally Alive!](https://dunglas.dev/2026/03/windows-support-for-frankenphp-its-finally-alive/) (9 months ago)
-- [Merry Christmas! FrankenPHP 1.11: Hot Reload, Structured Logging, and More Speed](https://dunglas.dev/2025/12/merry-christmas-frankenphp-1-11-hot-reload-structured-logging-and-more-speed/) (11 months ago)
+- [Merry Christmas! FrankenPHP 1.11: Hot Reload, Structured Logging, and More Speed](https://dunglas.dev/2025/12/merry-christmas-frankenphp-1-11-hot-reload-structured-logging-and-more-speed/) (1 year ago)
 
 ## ❤️ [Sponsors](https://github.com/sponsors/dunglas)
 
-- [Iandenh](https://github.com/Iandenh) (3 weeks ago)
+- [Iandenh](https://github.com/Iandenh) (4 weeks ago)
 - [Tugzrida](https://github.com/Tugzrida) (1 month ago)
 - [tihomir-stefanov](https://github.com/tihomir-stefanov) (1 month ago)
