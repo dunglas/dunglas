@@ -20,9 +20,9 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 ## 👷 Currently working on
 
-- [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (today)
-- [php/php-src](https://github.com/php/php-src): The PHP Interpreter (1 day ago)
-- [laravel/framework](https://github.com/laravel/framework): Laravel is a web application framework with expressive, elegant syntax. (1 day ago)
+- [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (1 day ago)
+- [php/php-src](https://github.com/php/php-src): The PHP Interpreter (2 days ago)
+- [laravel/framework](https://github.com/laravel/framework): Laravel is a web application framework with expressive, elegant syntax. (2 days ago)
 
 ## 🌱 Latest personal projects
 
@@ -42,4 +42,4 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 - [Iandenh](https://github.com/Iandenh) (4 weeks ago)
 - [Tugzrida](https://github.com/Tugzrida) (1 month ago)
-- [tihomir-stefanov](https://github.com/tihomir-stefanov) (1 month ago)
+- [tihomir-stefanov](https://github.com/tihomir-stefanov) (2 months ago)
