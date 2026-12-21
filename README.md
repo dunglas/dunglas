@@ -20,9 +20,9 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 ## 👷 Currently working on
 
-- [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (1 day ago)
-- [laravel/framework](https://github.com/laravel/framework): Laravel is a web application framework with expressive, elegant syntax. (2 days ago)
-- [rectorphp/rector-symfony](https://github.com/rectorphp/rector-symfony): Rector upgrade rules for Symfony (2 days ago)
+- [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (2 days ago)
+- [laravel/framework](https://github.com/laravel/framework): Laravel is a web application framework with expressive, elegant syntax. (3 days ago)
+- [rectorphp/rector-symfony](https://github.com/rectorphp/rector-symfony): Rector upgrade rules for Symfony (3 days ago)
 
 ## 🌱 Latest personal projects
 
@@ -40,6 +40,6 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 ## ❤️ [Sponsors](https://github.com/sponsors/dunglas)
 
-- [Iandenh](https://github.com/Iandenh) (4 weeks ago)
+- [Iandenh](https://github.com/Iandenh) (1 month ago)
 - [Tugzrida](https://github.com/Tugzrida) (1 month ago)
 - [tihomir-stefanov](https://github.com/tihomir-stefanov) (2 months ago)
