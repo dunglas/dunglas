@@ -20,8 +20,8 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 ## 👷 Currently working on
 
+- [dunglas/mercure](https://github.com/dunglas/mercure): 🪽 An open, easy, fast, reliable and battery-efficient solution for real-time communications (today)
 - [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (3 days ago)
-- [php/php-src](https://github.com/php/php-src): The PHP Interpreter (4 days ago)
 - [rectorphp/rector-symfony](https://github.com/rectorphp/rector-symfony): Rector upgrade rules for Symfony (4 days ago)
 
 ## 🌱 Latest personal projects
