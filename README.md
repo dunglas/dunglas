@@ -20,9 +20,9 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 ## 👷 Currently working on
 
+- [caddyserver/caddy](https://github.com/caddyserver/caddy): Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS (today)
+- [dunglas/go-urlpattern](https://github.com/dunglas/go-urlpattern): A spec-compliant implementation of the WHATWG URL Pattern Living Standard written in Go. (1 day ago)
 - [php/frankenphp](https://github.com/php/frankenphp): 🧟 The modern PHP app server (1 day ago)
-- [api-platform/docs](https://github.com/api-platform/docs): API Platform documentation (1 day ago)
-- [dunglas/frankenphp-website](https://github.com/dunglas/frankenphp-website): The website of FrankenPHP (1 day ago)
 
 ## 🌱 Latest personal projects
 
