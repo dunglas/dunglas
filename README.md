@@ -40,6 +40,6 @@ I write Go, C, PHP and JavaScript, mostly on web servers, real-time protocols, A
 
 ## ❤️ [Sponsors](https://github.com/sponsors/dunglas)
 
+- [pierresh](https://github.com/pierresh) (today)
 - [Iandenh](https://github.com/Iandenh) (1 month ago)
 - [Tugzrida](https://github.com/Tugzrida) (2 months ago)
-- [tihomir-stefanov](https://github.com/tihomir-stefanov) (2 months ago)
